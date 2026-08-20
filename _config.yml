@@ -1,0 +1,13 @@
+title: ZeroPointSix
+description: 记录技术、项目与思考。
+url: "https://mailultra.me"
+baseurl: ""
+lang: zh-CN
+
+theme: minima
+show_excerpts: true
+header_pages:
+  - about.md
+
+plugins:
+  - jekyll-feed
